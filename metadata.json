@@ -1,0 +1,6 @@
+{
+  "name": "معًا ضد التنمر المدرسي في الجزائر",
+  "description": "موقع توعوي وتربوي متكامل لمكافحة التنمر المدرسي في الجزائر، موجه للتلاميذ والأولياء والأساتذة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
