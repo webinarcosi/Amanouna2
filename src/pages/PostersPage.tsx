@@ -41,6 +41,26 @@ export function PostersPage({ onNavigate }: PostersPageProps) {
         <p className="text-base text-slate-600 sm:text-lg">
           شاهد العرض المتحرك للقصص التوعوية، أو حمّل الملصقات التربوية الجاهزة للطباعة والتعليق في الأقسام والممرات المدرسية الجزائرية.
         </p>
+
+        {/* Google Drive Folder Banner */}
+        <div className="mt-5 flex flex-col justify-between gap-4 rounded-2xl border border-teal-200 bg-teal-50/70 p-5 sm:flex-row sm:items-center">
+          <div>
+            <h2 className="font-display text-base font-bold text-teal-900">
+              مجلد الملصقات الرسمي على Google Drive
+            </h2>
+            <p className="mt-0.5 text-sm text-teal-800">
+              يمكنكم استعراض وتحميل كافة الملصقات الإضافية مباشرة من مجلد Google Drive المخصص للمبادرة.
+            </p>
+          </div>
+          <a
+            href="https://drive.google.com/drive/folders/1BfeELNFQiVbFgDOXvIi-hMJkz8FAxvJ-?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#0D9488] px-5 py-2.5 font-display text-sm font-bold text-white transition-colors hover:bg-[#0F766E]"
+          >
+            <span>فتح مجلد Google Drive</span>
+          </a>
+        </div>
       </div>
 
       {/* Interactive Animated Story Stage */}
