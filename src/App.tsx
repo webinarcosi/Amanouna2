@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { PageId } from './data/siteData';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { EmergencyBanner } from './components/EmergencyBanner';
 import { HomePage } from './pages/HomePage';
 import { VictimsPage } from './pages/VictimsPage';
 import { CyberPage } from './pages/CyberPage';
@@ -19,6 +20,7 @@ import { LegalPage } from './pages/LegalPage';
 import { PostersPage } from './pages/PostersPage';
 import { QuizPage } from './pages/QuizPage';
 import { ContactPage } from './pages/ContactPage';
+import { BystandersPage } from './pages/BystandersPage';
 
 const VALID_PAGES: PageId[] = [
   'home',
@@ -27,6 +29,7 @@ const VALID_PAGES: PageId[] = [
   'students',
   'students-girls',
   'students-boys',
+  'bystanders',
   'parents',
   'bullies',
   'administration',
@@ -71,6 +74,8 @@ export default function App() {
         return <StudentsPage audience="girls" onNavigate={navigate} />;
       case 'students-boys':
         return <StudentsPage audience="boys" onNavigate={navigate} />;
+      case 'bystanders':
+        return <BystandersPage onNavigate={navigate} />;
       case 'parents':
         return <ParentsPage onNavigate={navigate} />;
       case 'bullies':
@@ -100,6 +105,7 @@ export default function App() {
         انتقل إلى المحتوى الرئيسي
       </a>
 
+      <EmergencyBanner />
       <Header currentPage={currentPage} onNavigate={navigate} />
 
       <div id="main-content" className="flex-1">

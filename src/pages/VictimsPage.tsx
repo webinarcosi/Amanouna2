@@ -62,10 +62,15 @@ export function VictimsPage({ onNavigate }: VictimsPageProps) {
             الضحايا: لست وحدك ولا ذنب لك أبدًا
           </h1>
           <p className="mb-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-            يتعرّض التلميذ الضحية لأذى متكرر قد يكون جسديًا أو لفظيًا أو نفسيًا أو اجتماعيًا. أهم حقيقة يجب أن يعرفها كل طفل وأسرة هي أن الضحية لا تتحمل أي مسؤولية عن السلوك المؤذي الموجّه ضدها.
+            يتعرّض التلميذ الضحية لأذى متكرر قد يكون جسديًا أو لفظيًا أو نفسيًا أو اجتماعيًا. أهم حقيقة يجب أن يعرفها كل طفل وأسرة هي أن <strong>الضحية لا تتحمل أي مسؤولية أبدًا</strong> عن السلوك المؤذي الموجّه ضدها.
           </p>
-          <div className="rounded-xl border border-teal-200 bg-teal-50 p-5 text-sm font-semibold text-teal-900 sm:text-base">
-            رسالة طمأنينة: طلب المساعدة من الوالدين أو الأستاذ أو مستشار التوجيه هو خطوة شجاعة تحميك وتضع حدًا للأذى.
+          <div className="rounded-xl border border-teal-200 bg-teal-50 p-5 space-y-2 text-sm font-medium text-teal-900 sm:text-base">
+            <p className="font-bold">حقائق أساسية لحمايتك ودعمك:</p>
+            <ul className="list-disc space-y-1.5 pr-5">
+              <li><strong>لديك الحق في الحماية الكاملة</strong> من طرف المدرسة والأسرة والسلطات.</li>
+              <li><strong>لست مضطراً لتحمل أو حل هذه المشكلة بمفردك</strong>؛ طلب المساعدة ليس وشاية بل هو حق وحماية مشروعة.</li>
+              <li><strong>لا تحاول مواجهة المعتدي بمفردك</strong>، وتجنب الاعتقاد الخاطئ بأنه يجب عليك «التحمل بصمت» أو «التجاهل والتغاضي» فالتنمر ليس خلافاً عادياً.</li>
+            </ul>
           </div>
         </div>
 

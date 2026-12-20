@@ -13,12 +13,12 @@ export function BulliesPage({ onNavigate }: BulliesPageProps) {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
       <div className="mb-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <p className="mb-2 text-sm font-bold text-teal-700">فهم السلوك وتقويمه تربويًا</p>
+          <p className="mb-2 text-sm font-bold text-teal-700">فهم السلوك وتقويمه تربويًا دون وصم</p>
           <h1 className="mb-4 font-display text-3xl font-extrabold text-[#0F4C81] sm:text-4xl">
-            المتنمرون: نُوقف السلوك المؤذي ونُقوّم صاحبه
+            التقويم التربوي والتكفل بالتلميذ الذي مارس الإساءة
           </h1>
           <p className="mb-6 text-base leading-relaxed text-slate-600 sm:text-lg">
-            مواجهة التنمر بشكل جذري تعني حماية الضحية أولًا، وفي الوقت ذاته وضع حدود واضحة وحازمة للتلميذ القائم بالتنمر مع مرافقته تربويًا لاكتساب التعاطف والاحترام.
+            نحن نرفض <strong>السلوك المؤذي</strong> بحزم، لكننا لا نصم التلميذ بصفة ثابتة أو نعوت مثل «متنمر»، بل نتعامل معه كطفل يحتاج إلى فهم أثر أفعاله، تحمل المسؤولية، والإصلاح الإيجابي تحت إشراف تربوي.
           </p>
 
           <div className="space-y-4">
@@ -28,10 +28,10 @@ export function BulliesPage({ onNavigate }: BulliesPageProps) {
               </div>
               <div>
                 <h2 className="mb-1 font-display text-base font-bold text-[#0F4C81]">
-                  لماذا يلجأ بعض التلاميذ إلى التنمر؟
+                  1. فهم الأسباب والأثر (فهم المشكلة من جذورها)
                 </h2>
                 <p className="text-sm text-slate-600">
-                  قد يكون السبب تقليد سلوك عنيف، الرغبة في لفت الانتباه أو إثبات الذات بطريقة خاطئة، صعوبة التعبير عن الغضب، أو غياب الإحساس بأثر الكلمات المؤذية في مشاعر الآخرين.
+                  لماذا تصرف هكذا؟ قد يعكس السلوك صعوبات في التعبير عن المشاعر، ضغوطاً نفسية، أو رغبة غير مدركة في لفت الانتباه. نساعده على رؤية أثر تصرفه في مشاعر زميله.
                 </p>
               </div>
             </div>
@@ -42,10 +42,10 @@ export function BulliesPage({ onNavigate }: BulliesPageProps) {
               </div>
               <div>
                 <h2 className="mb-1 font-display text-base font-bold text-[#0F4C81]">
-                  نرفض السلوك لا التلميذ
+                  2. المسؤولية والإصلاح المُشرف (Réparation encadrée)
                 </h2>
                 <p className="text-sm text-slate-600">
-                  يجب إيقاف أي إيذاء فورًا وتطبيق قواعد المدرسة بوضوح لتحميل التلميذ مسؤولية أفعاله، دون اللجوء إلى العنف أو الإهانة التي قد تزيد من حدّة السلوك العدواني.
+                  العقوبة وحدها لا تبني الأخلاق. نطلب منه تحمل مسؤولية خطأه عبر إصلاح الضرر بطريقة تربوية (مثل الاعتذار الصادق، المساهمة في أنشطة صفية إيجابية، أو مساعدة الزملاء) دون إذلال أو إهانة.
                 </p>
               </div>
             </div>
@@ -56,10 +56,10 @@ export function BulliesPage({ onNavigate }: BulliesPageProps) {
               </div>
               <div>
                 <h2 className="mb-1 font-display text-base font-bold text-[#0F4C81]">
-                  كيف نساعده على التغيير الإيجابي؟
+                  3. الدعم التربوي والنفسي المستمر
                 </h2>
                 <p className="text-sm text-slate-600">
-                  إشراك الأسرة ومستشار التوجيه المدرسي، تنمية مهارات الحوار وضبط الغضب، وتشجيع المشاركة في أنشطة رياضية وفنية جماعية تُعزز الاحترام المتبادل.
+                  مرافقة التلميذ مع مستشار التوجيه المدرسي والأولياء لتعلم مهارات الذكاء العاطفي، حل النزاعات بالحوار، وبناء ثقة بالنفس تقوم على الاحترام المتبادل لا السيطرة.
                 </p>
               </div>
             </div>

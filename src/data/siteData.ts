@@ -5,6 +5,7 @@ export type PageId =
   | 'students'
   | 'students-girls'
   | 'students-boys'
+  | 'bystanders'
   | 'parents'
   | 'bullies'
   | 'administration'
@@ -40,6 +41,7 @@ export const NAV_ITEMS: NavItem[] = [
       { id: 'students', label: 'فضاء التلاميذ العام', desc: 'إرشادات شاملة لجميع التلاميذ' },
       { id: 'students-girls', label: 'البنات (التلميذات)', desc: 'دعم ونصائح خاصة بالبنات في المدرسة' },
       { id: 'students-boys', label: 'الأولاد (التلاميذ)', desc: 'نصائح للشجاعة السلمية وحماية الزملاء' },
+      { id: 'bystanders', label: 'أنا شاهد (الشهود)', desc: 'دور الشاهد الإيجابي والتدخل الآمن' },
     ],
   },
   { id: 'parents', label: 'فضاء الأولياء', navLabel: 'الأولياء', shortDesc: 'مرافقة الأسرة والاستماع الداعم' },

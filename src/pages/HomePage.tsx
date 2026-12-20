@@ -47,14 +47,22 @@ export function HomePage({ onNavigate }: HomePageProps) {
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-6"
+              className="lg:col-span-6 space-y-4"
             >
-              <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-blue-100 bg-white p-3 shadow-sm">
+              <div className="overflow-hidden rounded-2xl border border-blue-100 bg-white p-2.5 shadow-sm">
                 <ResilientImage
-                  src="/src/assets/images/home_top_banner_user.jpg"
-                  alt="رسم توعوي يظهر وقوف التلاميذ معًا لحماية زميلهم وصدّ الكلمات الجارحة في المدرسة"
-                  fallbackTitle="معًا ضد التنمر المدرسي"
-                  className="aspect-square w-full rounded-xl object-cover"
+                  src="/assets/aistudio/111_e34f60ba.jpeg"
+                  alt="ملصق توعوي رسمي حول التنمر المدرسي والفهم والرصد والتشريع في الجزائر"
+                  fallbackTitle="التنمر المدرسي: الفهم، الرصد، والتصرف"
+                  className="aspect-[4/3] w-full rounded-xl object-cover"
+                />
+              </div>
+              <div className="overflow-hidden rounded-2xl border border-teal-100 bg-white p-2.5 shadow-sm">
+                <ResilientImage
+                  src="/assets/aistudio/11_c96aaa1f.png"
+                  alt="ملصق إحصائيات وبروتوكول الوقاية من العنف والتنمر في الجزائر"
+                  fallbackTitle="ظاهرة التنمر والعنف المدرسي في الجزائر"
+                  className="aspect-[16/9] w-full rounded-xl object-cover"
                 />
               </div>
             </motion.div>

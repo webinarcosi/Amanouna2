@@ -31,10 +31,10 @@ export function ParentsPage({ onNavigate }: ParentsPageProps) {
             </div>
             <div className="rounded-xl border border-slate-200 bg-white p-5">
               <h2 className="mb-2 font-display text-base font-bold text-[#0F4C81]">
-                2. سجّل الوقائع وتواصل مع المدرسة
+                2. تواصل كتابياً مع المدرسة
               </h2>
               <p className="text-sm text-slate-600">
-                دوّن التواريخ والمواقف (واحفظ لقطات الشاشة في التنمر الإلكتروني)، ثم تواصل بهدوء مع الإدارة والأستاذ لإيجاد حل تربوي مشترك.
+                دوّن الوقائع، تواصل بطلب رسمي مع الإدارة ومستشار التوجيه، واطلب خطة حماية ومتابعة واضحة.
               </p>
             </div>
           </div>
@@ -57,28 +57,91 @@ export function ParentsPage({ onNavigate }: ParentsPageProps) {
         </motion.div>
       </div>
 
-      {/* Phrases Comparison */}
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+      {/* Warning Signs for Parents */}
+      <div className="mb-12 rounded-2xl border border-amber-200 bg-amber-50/60 p-6 sm:p-8">
+        <h2 className="mb-3 font-display text-xl font-extrabold text-amber-950">
+          ⚠️ العلامات التحذيرية لمعاناة الطفل (ما يجب أن تلاحظه)
+        </h2>
+        <p className="mb-5 text-sm text-slate-700">
+          قد لا يبوح الطفل مباشرة بتعرضه للتنمر. راقب هذه المؤشرات الجسدية والنفسية والدراسية:
+        </p>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="rounded-xl bg-white p-4 shadow-xs border border-amber-200">
+            <h3 className="font-bold text-amber-900 mb-1">الرفض المدرسي</h3>
+            <p className="text-xs text-slate-600">اختلاق أعذار متكررة للبقاء في البيت وتجنب الذهاب للمدرسة.</p>
+          </div>
+          <div className="rounded-xl bg-white p-4 shadow-xs border border-amber-200">
+            <h3 className="font-bold text-amber-900 mb-1">الآلام الجسدية (الصومات)</h3>
+            <p className="text-xs text-slate-600">شكوى متكررة صباحاً من الصداع، ألم البطن، أو الغثيان دون سبب طبي.</p>
+          </div>
+          <div className="rounded-xl bg-white p-4 shadow-xs border border-amber-200">
+            <h3 className="font-bold text-amber-900 mb-1">العزلة وتقلب المزاج</h3>
+            <p className="text-xs text-slate-600">الانطواء، فقدان الشغف بالهوايات، البكاء المفاجئ، أو الغضب الشديد.</p>
+          </div>
+          <div className="rounded-xl bg-white p-4 shadow-xs border border-amber-200">
+            <h3 className="font-bold text-amber-900 mb-1">اضطرابات النوم والشهية</h3>
+            <p className="text-xs text-slate-600">الأرق، الكوابيس الليلية، أو التغير المفاجئ في الوزن والشهية.</p>
+          </div>
+          <div className="rounded-xl bg-white p-4 shadow-xs border border-amber-200 lg:col-span-2">
+            <h3 className="font-bold text-red-700 mb-1">🚨 حالات الطوارئ النفسية والخطرة</h3>
+            <p className="text-xs text-slate-700">
+              إذا لاحظت علامات إيذاء للنفس أو تلميحات بأفكار انتحارية: <strong>لا تترك الطفل وحيداً أبداً</strong>، واطلب التدخل الطبي والنفسي العاجل فوراً.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Do's and Don'ts */}
+      <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-2">
         <div className="rounded-2xl border border-teal-200 bg-teal-50 p-6">
           <h2 className="mb-3 font-display text-lg font-extrabold text-teal-900">
-            عبارات مطمئنة يُنصح بقولها لطفلك
+            ✅ ما يجب فعله كولي أمر
           </h2>
-          <ul className="list-disc space-y-2 pr-5 text-sm font-medium text-teal-950 sm:text-base">
-            <li>«شكرًا لأنك أخبرتني، أنا فخور بشجاعتك وثقتك بي.»</li>
-            <li>«أنت لست وحدك، وسنتعاون مع المدرسة لحمايتك.»</li>
-            <li>«ما حدث ليس خطأك أبدًا، ومن حقك أن تشعر بالأمان.»</li>
+          <ul className="list-disc space-y-2 pr-5 text-sm font-medium text-teal-950">
+            <li>الاستماع بعمق وهدوء دون إشعار الطفل بأنه الملوم.</li>
+            <li>توثيق الأدلة والرسائل الرقمية (في التنمر الإلكتروني).</li>
+            <li>التواصل الرسمي كتابياً مع إدارة المدرسة ومستشار التوجيه.</li>
+            <li>طلب خطة واضحة للحماية والمتابعة داخل المؤسسة التربوية.</li>
           </ul>
         </div>
 
         <div className="rounded-2xl border border-orange-200 bg-orange-50 p-6">
           <h2 className="mb-3 font-display text-lg font-extrabold text-orange-900">
-            مواقف وعبارات يُفضّل تجنّبها
+            ❌ ما يجب تجنّبه تماماً
           </h2>
-          <ul className="list-disc space-y-2 pr-5 text-sm font-medium text-orange-950 sm:text-base">
-            <li>«لماذا لم تضربه أو ترد عليه بالمثل؟» (يزيد الأذى والمشكلات).</li>
-            <li>«الموضوع بسيط، لا تهتم له.» (يُشعر الطفل بالإهمال والعزلة).</li>
-            <li>الذهاب لمواجهة تلاميذ آخرين أو توبيخهم مباشرة في محيط المدرسة.</li>
+          <ul className="list-disc space-y-2 pr-5 text-sm font-medium text-orange-950">
+            <li>التقليل من شأن المشكلة أو قول «مجرد مزحة».</li>
+            <li>الطلب من الطفل «أن يضرب أو يدافع عن نفسه بالقوة».</li>
+            <li>الذهاب لمواجهة التلميذ الآخر أو أوليائه بشكل انفرادي في الشارع أو المدرسة.</li>
+            <li>النشر عن المشكلة في شبكات التواصل الاجتماعي دون تنسيق مع الجهات المختصة.</li>
           </ul>
+        </div>
+      </div>
+
+      {/* Child Profiles Sheets */}
+      <div className="mb-10 space-y-6">
+        <h2 className="font-display text-2xl font-extrabold text-[#0F4C81]">
+          ملفات إرشادية حسب وضعية طفلك
+        </h2>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+            <h3 className="mb-2 font-display text-lg font-bold text-teal-700">1. ابني ضحية للتنمر</h3>
+            <p className="text-xs leading-relaxed text-slate-600">
+              طمئنه بأنه لست مسؤولاً، امنحه الأمان التام، ولا تطلب منه المواجهة الفردية. رافق الإدارة المدرسية واطلب تفعيل آليات حماية الوسط المفتوح إن لزم الأمر.
+            </p>
+          </div>
+          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+            <h3 className="mb-2 font-display text-lg font-bold text-orange-600">2. ابني شاهد على التنمر</h3>
+            <p className="text-xs leading-relaxed text-slate-600">
+              امتدح شهامته وشجاعته عندما يخبرك بالأمر. درّبه على عدم المشاركة في السخرية ومساندة الزميل المتضرر دون تعريض نفسه للخطر.
+            </p>
+          </div>
+          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+            <h3 className="mb-2 font-display text-lg font-bold text-sky-700">3. ابني قام بالتنمر</h3>
+            <p className="text-xs leading-relaxed text-slate-600">
+              تجنب الوصم أو النعوت القاسية. ركز على تقويم السلوك، فهم الأسباب الكامنة وراء العدوان، تعليم التعاطف، والالتزام بالإصلاح والاعتذار دون إهانة.
+            </p>
+          </div>
         </div>
       </div>
 
