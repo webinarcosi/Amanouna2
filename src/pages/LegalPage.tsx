@@ -53,33 +53,64 @@ export function LegalPage({ onNavigate }: LegalPageProps) {
       </div>
 
       {/* Quick Jump Buttons to Documents */}
-      <div className="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-2">
+      <div className="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <div>
             <span className="font-display text-xs font-bold text-teal-700">المرجع التشريعي الوطني</span>
             <h2 className="mt-1 font-display text-lg font-bold text-[#0F4C81]">
-              قانون حماية الطفل رقم 15-12 (الجزائر)
+              قانون حماية الطفل رقم 15-12
             </h2>
             <p className="mt-2 text-sm text-slate-600">
-              قانون مؤرخ في 28 رمضان 1436 الموافق 15 يوليو 2015 المتعلق بحماية الطفل وآليات التدخل الاجتماعي والقضائي.
+              قانون مؤرخ في 28 رمضان 1436 الموافق 15 يوليو 2015 المتعلق بحماية الطفل وآليات التدخل.
+            </p>
+          </div>
+          <div className="mt-5 flex items-center gap-3">
+            <button
+              type="button"
+              onClick={() => setActivePdf('/assets/aistudio/A2015039_45dd53dc.pdf')}
+              className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-3.5 py-2 font-display text-xs font-bold text-white hover:bg-[#1D63B8] cursor-pointer"
+            >
+              <FileText className="h-4 w-4" aria-hidden="true" />
+              <span>معاينة</span>
+            </button>
+            <a
+              href="/assets/aistudio/A2015039_45dd53dc.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 font-display text-xs font-bold text-slate-700 hover:bg-slate-50"
+            >
+              <Download className="h-4 w-4 text-[#EA580C]" aria-hidden="true" />
+              <span>PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div>
+            <span className="font-display text-xs font-bold text-teal-700">تعديل قانون العقوبات</span>
+            <h2 className="mt-1 font-display text-lg font-bold text-[#0F4C81]">
+              القانون رقم 24-06 (لسنة 2024)
+            </h2>
+            <p className="mt-2 text-sm text-slate-600">
+              القانون المؤرخ في 28 أبريل 2024 المعدل والمتمم لقانون العقوبات وحماية الأفراد والقصر ضد الاعتداء والتشهير.
             </p>
           </div>
           <div className="mt-5 flex items-center gap-3">
             <button
               type="button"
               onClick={() => setActivePdf('/assets/aistudio/La_loi_15-12_en_arabe_54d63eef.pdf')}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-4 py-2 font-display text-xs font-bold text-white hover:bg-[#1D63B8] cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-3.5 py-2 font-display text-xs font-bold text-white hover:bg-[#1D63B8] cursor-pointer"
             >
               <FileText className="h-4 w-4" aria-hidden="true" />
-              <span>معاينة قانون 15-12</span>
+              <span>معاينة القانون</span>
             </button>
             <a
-              href="/assets/aistudio/La_loi_15-12_en_arabe_54d63eef.pdf"
-              download
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-display text-xs font-bold text-slate-700 hover:bg-slate-50"
+              href="https://www.joradp.dz/FTP/jo2024/F2024029.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 font-display text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
               <Download className="h-4 w-4 text-[#EA580C]" aria-hidden="true" />
-              <span>تحميل PDF</span>
+              <span>رسمي JORA</span>
             </a>
           </div>
         </div>
@@ -88,28 +119,28 @@ export function LegalPage({ onNavigate }: LegalPageProps) {
           <div>
             <span className="font-display text-xs font-bold text-teal-700">الدليل الأممي والدولي</span>
             <h2 className="mt-1 font-display text-lg font-bold text-[#0F4C81]">
-              تقرير الأمم المتحدة: إنهاء التنمر الإلكتروني معًا
+              تقرير الأمم المتحدة للتنمر
             </h2>
             <p className="mt-2 text-sm text-slate-600">
-              دليل ممثلة الأمين العام للأمم المتحدة المعنية بالعنف ضد الأطفال حول مواجهة التنمر الرقمي والذكاء الاصطناعي.
+              دليل ممثلة الأمين العام للأمم المتحدة المعنية بالعنف ضد الأطفال حول مواجهة التنمر الرقمي.
             </p>
           </div>
           <div className="mt-5 flex items-center gap-3">
             <button
               type="button"
               onClick={() => setActivePdf('/assets/aistudio/Cyberbullying-en_fa54d6f3.pdf')}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-4 py-2 font-display text-xs font-bold text-white hover:bg-[#1D63B8] cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#0F4C81] px-3.5 py-2 font-display text-xs font-bold text-white hover:bg-[#1D63B8] cursor-pointer"
             >
               <FileText className="h-4 w-4" aria-hidden="true" />
-              <span>معاينة التقرير الأممي</span>
+              <span>معاينة</span>
             </button>
             <a
               href="/assets/aistudio/Cyberbullying-en_fa54d6f3.pdf"
               download
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-display text-xs font-bold text-slate-700 hover:bg-slate-50"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 font-display text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
               <Download className="h-4 w-4 text-[#EA580C]" aria-hidden="true" />
-              <span>تحميل PDF</span>
+              <span>PDF</span>
             </a>
           </div>
         </div>
@@ -131,10 +162,35 @@ export function LegalPage({ onNavigate }: LegalPageProps) {
                 <strong>القانون رقم 08-04 المؤرخ في 23 يناير 2008 المتضمن القانون التوجيهي للتربية الوطنية:</strong> وخاصة المادة 21 التي تنص بوضوح على منع العقوبات البدنية، الإيذاء المعنوي، وكل أشكال العنف والتنمر داخل المؤسسات التعليمية.
               </li>
               <li>
-                <strong>القانون رقم 15-12 المؤرخ في 15 يوليو 2015 المتعلق بحماية الطفل:</strong> يحدد آليات الوقاية والحماية الاجتماعية والقضائية للأطفال في خطر أو ضحايا الاعتداءات، ويؤسس "الهيئة الوطنية لحماية وترقية الطفولة" ورقمها الأخضر 1111.
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span>
+                    <strong>القانون رقم 15-12 المؤرخ في 15 يوليو 2015 المتعلق بحماية الطفل:</strong> يحدد آليات الوقاية والحماية الاجتماعية والقضائية للأطفال في خطر أو ضحايا الاعتداءات، ويؤسس "الهيئة الوطنية لحماية وترقية الطفولة" ورقمها الأخضر 1111.
+                  </span>
+                  <a
+                    href="/assets/aistudio/A2015039_45dd53dc.pdf"
+                    download
+                    className="inline-flex items-center gap-1 rounded-md bg-teal-50 px-2.5 py-1 font-display text-xs font-bold text-teal-700 hover:bg-teal-100"
+                  >
+                    <Download className="h-3 w-3" aria-hidden="true" />
+                    <span>تحميل النص الرسمي PDF</span>
+                  </a>
+                </div>
               </li>
               <li>
-                <strong>القانون رقم 24-06 المؤرخ في 28 أبريل 2024 المعدل والمتمم لقانون العقوبات:</strong> يعزز حماية الأفراد والقصر ضد مختلف أشكال الاعتداء الجسدي واللفظي والابتزاز والمساس بالحياة الخاصة.
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span>
+                    <strong>القانون رقم 24-06 المؤرخ في 28 أبريل 2024 المعدل والمتمم لقانون العقوبات:</strong> يعزز حماية الأفراد والقصر ضد مختلف أشكال الاعتداء الجسدي واللفظي والابتزاز والمساس بالحياة الخاصة.
+                  </span>
+                  <a
+                    href="https://www.joradp.dz/FTP/jo2024/F2024029.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-md bg-teal-50 px-2.5 py-1 font-display text-xs font-bold text-teal-700 hover:bg-teal-100"
+                  >
+                    <Download className="h-3 w-3" aria-hidden="true" />
+                    <span>تحميل النص الرسمي (JORA)</span>
+                  </a>
+                </div>
               </li>
             </ul>
           </div>
