@@ -8,6 +8,7 @@ export type PageId =
   | 'parents'
   | 'bullies'
   | 'administration'
+  | 'legal'
   | 'posters'
   | 'quiz'
   | 'contact';
@@ -44,6 +45,7 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'parents', label: 'فضاء الأولياء', navLabel: 'الأولياء', shortDesc: 'مرافقة الأسرة والاستماع الداعم' },
   { id: 'bullies', label: 'المتنمرون', navLabel: 'المتنمرون', shortDesc: 'فهم السلوك العدواني وتقويمه' },
   { id: 'administration', label: 'فضاء الإدارة', navLabel: 'الإدارة', shortDesc: 'بروتوكول التدخل والوقاية المدرسية' },
+  { id: 'legal', label: 'الإطار القانوني والعقوبات', navLabel: 'القانون', shortDesc: 'التشريع الجزائري وحماية الطفل' },
   { id: 'posters', label: 'الملصقات والأنيميشن', navLabel: 'الملصقات', shortDesc: 'معرض ملصقات وقصص توعوية متحركة' },
 ];
 

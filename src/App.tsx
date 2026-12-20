@@ -15,6 +15,7 @@ import { StudentsPage } from './pages/StudentsPage';
 import { ParentsPage } from './pages/ParentsPage';
 import { BulliesPage } from './pages/BulliesPage';
 import { AdminPage } from './pages/AdminPage';
+import { LegalPage } from './pages/LegalPage';
 import { PostersPage } from './pages/PostersPage';
 import { QuizPage } from './pages/QuizPage';
 import { ContactPage } from './pages/ContactPage';
@@ -29,6 +30,7 @@ const VALID_PAGES: PageId[] = [
   'parents',
   'bullies',
   'administration',
+  'legal',
   'posters',
   'quiz',
   'contact',
@@ -75,6 +77,8 @@ export default function App() {
         return <BulliesPage onNavigate={navigate} />;
       case 'administration':
         return <AdminPage onNavigate={navigate} />;
+      case 'legal':
+        return <LegalPage onNavigate={navigate} />;
       case 'posters':
         return <PostersPage onNavigate={navigate} />;
       case 'quiz':
