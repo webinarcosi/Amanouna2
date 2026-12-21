@@ -59,9 +59,9 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </div>
               <div className="overflow-hidden rounded-2xl border-2 border-orange-200 bg-white p-2 shadow-lg hover:shadow-xl transition-shadow sm:mt-6">
                 <ResilientImage
-                  src="/assets/aistudio/________________________________________40fab780.png"
-                  alt="ملصق توعوي رسمي: معًا ضد التحرش بين المراهقين في الجزائر"
-                  fallbackTitle="معًا ضد التحرش بين المراهقين"
+                  src="/assets/aistudio/p2_3ad4894d.png"
+                  alt="ملصق توعوي رسمي: التنمر المدرسي جرح في القلب"
+                  fallbackTitle="التنمر المدرسي جرح في القلب"
                   className="aspect-[3/4] w-full rounded-xl object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>
