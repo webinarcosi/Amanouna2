@@ -159,7 +159,20 @@ export function LegalPage({ onNavigate }: LegalPageProps) {
             </p>
             <ul className="list-disc space-y-2 pr-5">
               <li>
-                <strong>القانون رقم 08-04 المؤرخ في 23 يناير 2008 المتضمن القانون التوجيهي للتربية الوطنية:</strong> وخاصة المادة 21 التي تنص بوضوح على منع العقوبات البدنية، الإيذاء المعنوي، وكل أشكال العنف والتنمر داخل المؤسسات التعليمية.
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span>
+                    <strong>القانون رقم 08-04 المؤرخ في 23 يناير 2008 المتضمن القانون التوجيهي للتربية الوطنية:</strong> وخاصة المادة 21 التي تنص بوضوح على منع العقوبات البدنية، الإيذاء المعنوي، وكل أشكال العنف والتنمر داخل المؤسسات التعليمية.
+                  </span>
+                  <a
+                    href="https://www.joradp.dz/FTP/jo2008/F2008002.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 rounded-md bg-teal-50 px-2.5 py-1 font-display text-xs font-bold text-teal-700 hover:bg-teal-100"
+                  >
+                    <Download className="h-3 w-3" aria-hidden="true" />
+                    <span>تحميل النص الرسمي (JORA)</span>
+                  </a>
+                </div>
               </li>
               <li>
                 <div className="flex flex-wrap items-center justify-between gap-2">

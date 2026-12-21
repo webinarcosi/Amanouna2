@@ -47,22 +47,22 @@ export function HomePage({ onNavigate }: HomePageProps) {
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-6 space-y-4"
+              className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4"
             >
-              <div className="overflow-hidden rounded-2xl border border-blue-100 bg-white p-2.5 shadow-sm">
+              <div className="overflow-hidden rounded-2xl border-2 border-teal-200 bg-white p-2 shadow-lg hover:shadow-xl transition-shadow">
                 <ResilientImage
-                  src="/assets/aistudio/111_e34f60ba.jpeg"
-                  alt="ملصق توعوي رسمي حول التنمر المدرسي والفهم والرصد والتشريع في الجزائر"
-                  fallbackTitle="التنمر المدرسي: الفهم، الرصد، والتصرف"
-                  className="aspect-[4/3] w-full rounded-xl object-cover"
+                  src="/assets/aistudio/__________________________________89dddba6.png"
+                  alt="ملصق توعوي رسمي: معًا ضد التنمر المدرسي في الجزائر"
+                  fallbackTitle="معًا ضد التنمر المدرسي"
+                  className="aspect-[3/4] w-full rounded-xl object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>
-              <div className="overflow-hidden rounded-2xl border border-teal-100 bg-white p-2.5 shadow-sm">
+              <div className="overflow-hidden rounded-2xl border-2 border-orange-200 bg-white p-2 shadow-lg hover:shadow-xl transition-shadow sm:mt-6">
                 <ResilientImage
-                  src="/assets/aistudio/11_c96aaa1f.png"
-                  alt="ملصق إحصائيات وبروتوكول الوقاية من العنف والتنمر في الجزائر"
-                  fallbackTitle="ظاهرة التنمر والعنف المدرسي في الجزائر"
-                  className="aspect-[16/9] w-full rounded-xl object-cover"
+                  src="/assets/aistudio/________________________________________40fab780.png"
+                  alt="ملصق توعوي رسمي: معًا ضد التحرش بين المراهقين في الجزائر"
+                  fallbackTitle="معًا ضد التحرش بين المراهقين"
+                  className="aspect-[3/4] w-full rounded-xl object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>
             </motion.div>
