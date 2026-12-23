@@ -47,22 +47,22 @@ export function HomePage({ onNavigate }: HomePageProps) {
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center"
+              className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 items-center"
             >
-              <div className="relative overflow-hidden rounded-[40%_60%_50%_50%/50%_40%_60%_50%] border-4 border-teal-300/80 bg-gradient-to-tr from-teal-100 to-sky-100 p-3 shadow-2xl hover:scale-105 transition-all duration-300 [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]">
+              <div className="overflow-hidden rounded-2xl border-2 border-teal-200 bg-white p-2 shadow-lg hover:shadow-xl transition-shadow">
                 <ResilientImage
                   src="/assets/aistudio/__________________________________89dddba6.png"
                   alt="ملصق توعوي رسمي: معًا ضد التنمر المدرسي في الجزائر"
                   fallbackTitle="معًا ضد التنمر المدرسي"
-                  className="aspect-[3/4] w-full rounded-[35%_55%_45%_45%/45%_35%_55%_45%] object-cover"
+                  className="aspect-[3/4] w-full rounded-xl object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>
-              <div className="relative overflow-hidden rounded-[50%_40%_50%_60%/40%_60%_40%_50%] border-4 border-orange-300/80 bg-gradient-to-tr from-orange-100 to-amber-100 p-3 shadow-2xl hover:scale-105 transition-all duration-300 sm:mt-8 [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]">
+              <div className="overflow-hidden rounded-2xl border-2 border-orange-200 bg-white p-2 shadow-lg hover:shadow-xl transition-shadow">
                 <ResilientImage
                   src="/assets/aistudio/p2_3ad4894d.png"
                   alt="ملصق توعوي رسمي: التنمر المدرسي جرح في القلب"
                   fallbackTitle="التنمر المدرسي جرح في القلب"
-                  className="aspect-[3/4] w-full rounded-[45%_35%_55%_45%/35%_55%_45%_55%] object-cover"
+                  className="aspect-[3/4] w-full rounded-xl object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>
             </motion.div>
